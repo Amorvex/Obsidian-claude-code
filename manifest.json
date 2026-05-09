@@ -1,0 +1,10 @@
+{
+  "id": "claude-code-sidebar",
+  "name": "Claude Code Sidebar",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Chat with Claude AI in a sidebar panel, with vault context awareness.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
